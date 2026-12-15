@@ -24,7 +24,6 @@
 
 ## Install
 
-Replace `YOUR-GITHUB-USERNAME` with your GitHub username:
 
 ```bash
 pkg update -y
