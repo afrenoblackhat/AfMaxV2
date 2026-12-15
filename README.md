@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="afmaxv2-banner-sangar.png" width="100%">
+</p>
 # AfMaxV2 — Termux Red Edition
 
 **AfMaxV2** is a menu-driven Termux installer and launcher for 50 command-line packages and utilities. It includes network diagnostics, development tools, system utilities, and selected cybersecurity tools.
@@ -113,3 +116,5 @@ AfMaxV2 is provided for learning, system administration, and authorized security
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
